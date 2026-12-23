@@ -1,0 +1,112 @@
+{
+ "skin": {
+  "uptakeKey": null,
+  "file": "partokav_shell.glb",
+  "tris": 173628
+ },
+ "skeleton": {
+  "uptakeKey": "skeleton",
+  "file": "partokav_skeleton.glb",
+  "tris": 294091
+ },
+ "brain": {
+  "uptakeKey": "brain",
+  "file": "partokav_head.glb",
+  "tris": 95653
+ },
+ "liver": {
+  "uptakeKey": "liver",
+  "file": "partokav_organs.glb",
+  "tris": 38070
+ },
+ "spleen": {
+  "uptakeKey": "spleen",
+  "file": "partokav_organs.glb",
+  "tris": 1330
+ },
+ "pancreas": {
+  "uptakeKey": "pancreas",
+  "file": "partokav_organs.glb",
+  "tris": 4890
+ },
+ "stomach": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 1810
+ },
+ "gallbladder": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 2396
+ },
+ "kidney_left": {
+  "uptakeKey": "kidneys",
+  "file": "partokav_organs.glb",
+  "tris": 2982
+ },
+ "kidney_right": {
+  "uptakeKey": "kidneys",
+  "file": "partokav_organs.glb",
+  "tris": 2310
+ },
+ "bladder": {
+  "uptakeKey": "bladder",
+  "file": "partokav_organs.glb",
+  "tris": 226
+ },
+ "prostate": {
+  "uptakeKey": "prostate",
+  "file": "partokav_organs.glb",
+  "tris": 442
+ },
+ "adrenal": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 6290
+ },
+ "esophagus": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 578
+ },
+ "duodenum": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 1860
+ },
+ "small_intestine": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 13910
+ },
+ "large_intestine": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 14488
+ },
+ "diaphragm": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 22366
+ },
+ "lung_right": {
+  "uptakeKey": "lungs",
+  "file": "partokav_organs.glb",
+  "tris": 8498
+ },
+ "lung_left": {
+  "uptakeKey": "lungs",
+  "file": "partokav_organs.glb",
+  "tris": 6812
+ },
+ "trachea": {
+  "uptakeKey": null,
+  "file": "partokav_organs.glb",
+  "tris": 952
+ },
+ "heart": {
+  "uptakeKey": "heart",
+  "file": "partokav_organs.glb",
+  "tris": 149198
+ }
+}
